@@ -1,4 +1,4 @@
-## Welcome to the eapa wiki!
+Welcome to the eapa wiki!
 
 Project description (en):
 
